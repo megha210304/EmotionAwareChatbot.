@@ -1,6 +1,12 @@
 # Emotion-Aware Chatbot
 
 An intelligent chatbot that detects emotions in user messages and responds with empathetic, context-aware replies. Built with Python, Streamlit, and TextBlob for sentiment analysis.
+<img width="1771" height="746" alt="Screenshot 2025-10-06 154942" src="https://github.com/user-attachments/assets/ebb25d27-03a2-4159-9ac5-d43e4261aea5" />
+<img width="1901" height="827" alt="Screenshot 2025-10-06 155720" src="https://github.com/user-attachments/assets/803e8a99-50a9-431c-bd20-87f82b91978f" />
+<img width="1888" height="867" alt="Screenshot 2025-10-06 155826" src="https://github.com/user-attachments/assets/8333b446-628e-4930-9802-6a7482c5591e" />
+
+
+
 
 ## Features
 
